@@ -1,0 +1,55 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<title>Informes BI — acceso restringido</title>
+<style>
+ body{margin:0;background:#fbfaf7;color:#241f1a;font:15px/1.55 "Segoe UI",system-ui,sans-serif;
+      display:flex;min-height:100vh;align-items:center;justify-content:center}
+ .caja{background:#fff;border:1px solid #e9e2d8;border-left:4px solid #b3232e;border-radius:8px;
+       padding:34px 38px;max-width:400px;width:90%}
+ h1{font-family:Georgia,serif;font-size:1.25rem;margin:0 0 4px}
+ p{color:#7a6f64;font-size:.86rem;margin:0 0 18px}
+ label{display:block;color:#7a6f64;font-size:.78rem;font-weight:700;margin:8px 0 3px}
+ input{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #e9e2d8;border-radius:6px;
+       font-size:1rem}
+ button{width:100%;background:#b3232e;color:#fff;border:0;border-radius:6px;padding:11px;
+        margin-top:14px;font-weight:700;font-size:.95rem;cursor:pointer}
+ .err{color:#b3232e;font-size:.82rem;margin-top:10px;display:none}
+</style></head><body>
+<div class="caja"><h1>Andrés Carne de Res · Informes BI</h1>
+<p>Acceso restringido. Ingresa tu código de acceso.</p>
+<form id="f"><label for="p">Código de acceso</label><input id="p" type="password" inputmode="text"
+ autocomplete="current-password" placeholder="Código" autofocus>
+<button>Entrar</button><div class="err" id="e">Datos incorrectos — intenta de nuevo.</div></form></div>
+<script>
+const PAQUETES=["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"];
+async function descifrar(b64,cred){
+  const raw=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));
+  const salt=raw.slice(0,16),iv=raw.slice(16,28),ct=raw.slice(28);
+  const km=await crypto.subtle.importKey("raw",new TextEncoder().encode(cred),"PBKDF2",false,["deriveKey"]);
+  const k=await crypto.subtle.deriveKey({name:"PBKDF2",salt:salt,iterations:600000,hash:"SHA-256"},
+        km,{name:"AES-GCM",length:256},false,["decrypt"]);
+  const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:iv},k,ct);
+  return new TextDecoder().decode(pt);
+}
+async function abrirCred(cred){
+  for(const b64 of PAQUETES){
+    try{
+      const html=await descifrar(b64,cred);
+      localStorage.setItem("bi_k",cred);
+      document.open();document.write(html);document.close();
+      return;
+    }catch(_){}
+  }
+  throw new Error("credenciales");
+}
+document.getElementById("f").addEventListener("submit",async ev=>{
+  ev.preventDefault();
+  try{await abrirCred(document.getElementById("p").value);}
+  catch(_){document.getElementById("e").style.display="block";}
+});
+const g=localStorage.getItem("bi_k");
+if(g){abrirCred(g).catch(()=>localStorage.removeItem("bi_k"));}
+</script></body></html>
